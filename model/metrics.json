@@ -1,0 +1,23 @@
+{
+  "project": "soluble-assignment-obasooto",
+  "author": "obasooto michael oluwasefunmi",
+  "dataset": "solubility",
+  "data_source": "https://raw.githubusercontent.com/deepchem/deepchem/master/datasets/delaney-processed.csv",
+  "endpoint": "log solubility",
+  "n_compounds": 1128,
+  "n_scaffolds": 585,
+  "lipinski_pass_percent": 90.2,
+  "mean_molecular_weight": 203.9,
+  "features": "Morgan fingerprint, radius 2, 2048 bits",
+  "model": "RandomForestRegressor(n_estimators=150, min_samples_leaf=2)",
+  "random_split_r2": 0.703,
+  "random_split_rmse": 1.185,
+  "random_split_mae": 0.894,
+  "scaffold_split_r2": 0.607,
+  "scaffold_split_rmse": 1.377,
+  "y_scramble_r2": -0.147,
+  "mean_nearest_neighbour_similarity": 0.511,
+  "seed": 42,
+  "rdkit_version": "2026.09.3",
+  "sklearn_version": "1.6.1"
+}
